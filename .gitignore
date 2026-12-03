@@ -8,3 +8,4 @@ __pycache__/
 *.tgz
 labs/lab10-cloudwatch/out/
 .DS_Store
+/docs/defense-speech.md
